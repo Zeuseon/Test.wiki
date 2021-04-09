@@ -4,3 +4,5 @@ Aprendí algunas cosas básicas de HTML, elementos, encabezados, atributos, styl
 
 Hice algunas lecciones de Freecodecamp y lo que he hecho hasta ahora me gusta mucho, tratar de llegar a una solución por mi mismo.
 
+
+
