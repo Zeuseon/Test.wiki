@@ -63,5 +63,4 @@ Una lista tiene que anidar otra lista
 Enlance externo/pagina nueva
 enlance footer con ID
 Enlance desactivado
-
-
+<imagen>
