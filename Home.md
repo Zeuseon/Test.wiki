@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
+
 <html>
 <head> 
 <title>Mi primera pagina</title>
@@ -48,7 +49,7 @@ Mi ordenador tiene los siguientes componentes
 
 <p>Mi repositorio donde ire poniendo mis projectos personales de aprendizaje</p>
 
-<a href="https://github.com/Zeuseon?tab=repositories"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="HTML tutorial" style="width:55px;height:55px;"></a>
+<a href="https://github.com/Zeuseon?tab=repositories"><img src="https://pngimg.com/uploads/github/github_PNG70.png" alt="HTML tutorial" style="width:55px;height:55px;"></a>
 
 
 
