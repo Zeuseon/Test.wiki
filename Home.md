@@ -51,6 +51,9 @@ Mi ordenador tiene los siguientes componentes
 
 <a href="https://github.com/Zeuseon?tab=repositories"><img src="https://pngimg.com/uploads/github/github_PNG70.png" alt="HTML tutorial" style="width:55px;height:55px;"></a>
 
+<div>
+<a href="https://github.com/Zeuseon" target="_blank">Visita mi perfil!</a>
+
 
 
 
