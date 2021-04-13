@@ -24,12 +24,14 @@ th, td {
 </head>
 <body>
 
-<h2>Horario escolar</h2>
 	
-	<caption>U.E.P Agustin Aveledo</caption>
-
+<thead>
 <table style="width:100%">
+	<h2
+	<caption>Horario de clase</caption>
+	</h2>
 	<thead>
+	
   <tr>
 	<th>Hora/dia</th>
     <th>Lunes</th> 
@@ -37,10 +39,10 @@ th, td {
 	<th>Miercoles</th>
 	<th>Jueves</th>
 	<th>Viernes</th>
-
-
-	 
 	  
+	</thead>
+		<tbody>
+	
   </tr>
   <tr>
 	  <td>9:00</td>
@@ -83,12 +85,12 @@ th, td {
 		<th colspan="6"><center>Recreo</center></th>
 			
 			 <tr>
-			 <td>12:30</td>
-			 <td>Mates</td>
-			 <td>Mates</td>
-			 <td>Mates</td>
-			 <td>Mates</td>
-			 <td>Sociales</td>
+				 <td>12:30</td>
+				 <td>Mates</td>
+				 <td>Mates</td>
+				 <td>Mates</td>
+				 <td>Mates</td>
+				 <td>Sociales</td>
 				 	 <tr>
 		 <td>13:15</td>
 		<td>C.Digital</td>
@@ -97,11 +99,13 @@ th, td {
 		 <td>C.Digital</td>
 		 <td>Mates</td>
 						 
-  
+				
+					 </tbody>
+				 <tfoot> </tfoot>
   </tr>
-  
    
-    
-  </tr>
 </table>
+		   
+		   
+		   
 		   
